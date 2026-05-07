@@ -65,7 +65,7 @@ class personalinfoinfo(employeeinfo):
 
 
 per = personalinfoinfo('Nikitha')
-# per.generalinfo()
-# per.salaryinfo()
+per.generalinfo()
+per.salaryinfo()
 
 
